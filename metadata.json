@@ -1,0 +1,6 @@
+{
+  "name": "ZURÉA | Tanzanian Botanics",
+  "description": "An educational botanical skincare concept store inspired by Tanzania and Aureva Zanzibar Resort.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
