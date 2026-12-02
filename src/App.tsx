@@ -227,7 +227,7 @@ export default function App() {
             className="flex shrink-0 items-center transition-opacity duration-150 hover:opacity-80"
           >
             <img
-              src="/zurea.svg"
+              src={`${import.meta.env.BASE_URL}zurea.svg`}
               alt="ZURÉA Tanzanian Botanics"
               width={800}
               height={400}
@@ -772,7 +772,7 @@ export default function App() {
             className="inline-flex shrink-0 items-center transition-opacity duration-150 hover:opacity-80"
           >
             <img
-              src="/zurea.svg"
+              src={`${import.meta.env.BASE_URL}zurea.svg`}
               alt="ZURÉA Tanzanian Botanics"
               width={800}
               height={400}
