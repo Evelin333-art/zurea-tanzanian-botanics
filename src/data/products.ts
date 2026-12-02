@@ -29,9 +29,9 @@ export interface Product {
 }
 
 export const EDITORIAL_IMAGES = {
-  hero: '/assets/aistudio/01-baobab-facial-oil_270faf36.jpg',
-  botanics: '/src/assets/images/zurea_tanzanian_botanics_1796144901897.jpg',
-  spa: '/src/assets/images/zurea_aureva_spa_1796144903205.jpg',
+  hero: `${import.meta.env.BASE_URL}assets/aistudio/01-baobab-facial-oil_270faf36.jpg`,
+  botanics: new URL('../assets/images/zurea_tanzanian_botanics_1796144901897.jpg', import.meta.url).href,
+  spa: new URL('../assets/images/zurea_aureva_spa_1796144903205.jpg', import.meta.url).href,
 } as const;
 
 export const CATEGORIES: readonly ('All' | ProductCategory)[] = [
@@ -53,7 +53,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Amber glass pipette vessel inspired by cold-pressed Tanzanian baobab seed.',
     vesselType: 'dropper',
     vesselTone: 'amber',
-    photo: '/assets/aistudio/01-baobab-facial-oil_270faf36.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/01-baobab-facial-oil_270faf36.jpg`,
   },
   {
     id: 2,
@@ -65,7 +65,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Amber glass apothecary jar inspired by lush East African moringa groves.',
     vesselType: 'jar',
     vesselTone: 'amber',
-    photo: '/assets/aistudio/02-moringa-body-cream_1468886a.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/02-moringa-body-cream_1468886a.jpg`,
   },
   {
     id: 3,
@@ -77,7 +77,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Wide-mouth glass vessel imagined for slow coastal exfoliation rituals.',
     vesselType: 'wide-jar',
     vesselTone: 'frosted',
-    photo: '/assets/aistudio/03-coconut-body-scrub_da297bd3.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/03-coconut-body-scrub_da297bd3.jpg`,
   },
   {
     id: 4,
@@ -89,7 +89,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Amber glass pump bottle inspired by the warm aromatic spice orchards of Zanzibar.',
     vesselType: 'bottle',
     vesselTone: 'amber',
-    photo: '/assets/aistudio/04-zanzibar-clove-body-oil_c5f0022c.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/04-zanzibar-clove-body-oil_c5f0022c.jpg`,
   },
   {
     id: 5,
@@ -101,7 +101,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Compact frosted balm pot conceived for unhurried evening cleansing.',
     vesselType: 'balm-jar',
     vesselTone: 'amber',
-    photo: '/assets/aistudio/05-botanical-cleansing-balm_e310f035.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/05-botanical-cleansing-balm_e310f035.jpg`,
   },
   {
     id: 6,
@@ -113,7 +113,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'UV-protective amber dropper bottle inspired by fresh East African moringa.',
     vesselType: 'dropper',
     vesselTone: 'olive',
-    photo: '/assets/aistudio/06-moringa-facial-serum_6f934350.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/06-moringa-facial-serum_6f934350.jpg`,
   },
   {
     id: 7,
@@ -125,7 +125,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Weighted amber glass jar with brushed gold lid designed for quiet evening skincare.',
     vesselType: 'jar',
     vesselTone: 'clay',
-    photo: '/assets/aistudio/07-baobab-night-cream_14bfa887.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/07-baobab-night-cream_14bfa887.jpg`,
   },
   {
     id: 8,
@@ -137,7 +137,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Amber glass pump dispenser inspired by sun-drenched coastal aloe leaves.',
     vesselType: 'tall-gel',
     vesselTone: 'olive',
-    photo: '/assets/aistudio/08-aloe-vera-facial-gel_bcde763a.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/08-aloe-vera-facial-gel_bcde763a.jpg`,
   },
   {
     id: 9,
@@ -149,7 +149,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Generous amber glass jar uniting island coconut and cured vanilla bean notes.',
     vesselType: 'wide-jar',
     vesselTone: 'clay',
-    photo: '/assets/aistudio/09-coconut-and-vanilla-body-butter_576cfcb4.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/09-coconut-and-vanilla-body-butter_576cfcb4.jpg`,
   },
   {
     id: 10,
@@ -161,7 +161,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Rich amber apothecary jar inspired by roasted East African coffee.',
     vesselType: 'wide-jar',
     vesselTone: 'espresso',
-    photo: '/assets/aistudio/10-zanzibar-coffee-body-scrub_129dc402.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/10-zanzibar-coffee-body-scrub_129dc402.jpg`,
   },
   {
     id: 11,
@@ -173,7 +173,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Amber glass jar with gold cap referencing Tanzanian roselle hibiscus.',
     vesselType: 'balm-jar',
     vesselTone: 'clay',
-    photo: '/assets/aistudio/11-hibiscus-facial-mask_3bef2a58.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/11-hibiscus-facial-mask_3bef2a58.jpg`,
   },
   {
     id: 12,
@@ -185,7 +185,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Matte ivory hand cream tube with gold cap conceived for daily travel and bedside rituals.',
     vesselType: 'tube',
     vesselTone: 'frosted',
-    photo: '/assets/aistudio/12-baobab-and-shea-hand-cream_cc88f09e.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/12-baobab-and-shea-hand-cream_cc88f09e.jpg`,
   },
   {
     id: 13,
@@ -197,7 +197,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Fine-mist amber glass atomizer inspired by morning dew over the Zanzibar coastline.',
     vesselType: 'mist',
     vesselTone: 'olive',
-    photo: '/assets/aistudio/13-hydrating-facial-mist_a52fdc0d.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/13-hydrating-facial-mist_a52fdc0d.jpg`,
   },
   {
     id: 14,
@@ -209,7 +209,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Frosted pocket glass pot with gold lid for understated daily lip care.',
     vesselType: 'tin',
     vesselTone: 'frosted',
-    photo: '/assets/aistudio/14-coconut-lip-balm_b4cd4368.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/14-coconut-lip-balm_b4cd4368.jpg`,
   },
   {
     id: 15,
@@ -221,7 +221,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Clear glass apothecary jar inspired by mineral sea salt and island spices.',
     vesselType: 'bath-jar',
     vesselTone: 'espresso',
-    photo: '/assets/aistudio/15-zanzibar-spice-bath-salts_b85a23ec.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/15-zanzibar-spice-bath-salts_b85a23ec.jpg`,
   },
   {
     id: 16,
@@ -233,7 +233,7 @@ export const PRODUCTS: Product[] = [
     ritualNote: 'Refillable gold-pump bottle designed for Aureva Zanzibar bath suites.',
     vesselType: 'pump',
     vesselTone: 'amber',
-    photo: '/assets/aistudio/16-moringa-and-coconut-body-wash_d214649c.jpg',
+    photo: `${import.meta.env.BASE_URL}assets/aistudio/16-moringa-and-coconut-body-wash_d214649c.jpg`,
   },
 ];
 
